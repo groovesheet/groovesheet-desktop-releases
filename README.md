@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://www.groovesheet.net"><img src="assets/banner.png" alt="GrooveSheet desktop app" width="100%"></a>
+</p>
+
 # GrooveSheet desktop downloads
 
 Downloads for the [GrooveSheet](https://www.groovesheet.net) desktop app for Windows and Ubuntu: upload a song or

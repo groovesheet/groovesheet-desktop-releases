@@ -28,3 +28,9 @@ You need a GrooveSheet account. Terms: https://www.groovesheet.net/terms. Privac
 Help: https://www.groovesheet.net/help.
 
 Copyright 2026 Kelin Studio Pte. Ltd. This repository holds release files only.
+
+---
+
+<p align="center">
+  <a href="https://www.kelin.studio"><img src="assets/footer.png" alt="Kelin Studio, built in Singapore" width="100%"></a>
+</p>
